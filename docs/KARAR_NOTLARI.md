@@ -22,7 +22,7 @@ Form e-posta taslağı açar; bağımsız mesaj gönderim altyapısı kurulmadı
 
 ## 4 Eduscope
 
-**FACT:** Kullanıcının bu konuşmadaki yeni bilgisiyle `https://scheduler.com.tr` kullanıldı. Menü etiketi Eduscope olarak kaldı. Adres `src/data/site.ts` içinde tek noktadan değişir.
+**FACT:** Kullanıcının bu konuşmadaki yeni bilgisiyle `https://scheduler.com.tr` kullanıldı. **Güncel karar (23 Aralık 2026):** bağlantı doğrudan `https://eduscope.com.tr`. Eduscope markası tescillidir; belge `docs/SOURCES.md` içinde kayıtlıdır. Menü etiketi Eduscope olarak kaldı. Adres `src/data/site.ts` içinde tek noktadan değişir.
 
 27 Ekim 2026 sonraki talebi: Eduscope için Q.E.D. sloganı. Standart Latince yazımıyla `Quod. Erat. Demonstrandum.` kullanıldı; `src/data/en.ts` içinde tek noktadan yönetilir.
 
@@ -38,9 +38,9 @@ Kuruluş tarihi, ekip sayısı, müşteri listesi, kurucu biyografisi, ödül, o
 
 ## 6 Son kurumsal domain ve yayın
 
-Kaynak imzada `matchanddesign.com` bulunuyor; bu sitenin nihai domain'i olarak otomatik atanmadı. Local sürüm indekslemeye kapalı. Sorulacak: Kurumsal sitenin nihai domain'i hangisi? Yerel tasarım ve içerik onayından sonra hosting, sitemap, canonical, indeksleme ve gerekiyorsa analitik birlikte ele alınacak.
+Kaynak imzada `matchanddesign.com` bulunuyor; ilk sürümde nihai domain olarak otomatik atanmamıştı. Yerel tasarım ve içerik onayından sonra hosting, sitemap, canonical, indeksleme ve gerekiyorsa analitik birlikte ele alınacak.
 
-**Karar (24 Kasım 2026):** Nihai domain `https://matchanddesign.com` olarak onaylandı; GitHub Pages sertifikası çalışıyor ve Enforce HTTPS açık. `.github/workflows/deploy.yml` içinde `PUBLIC_SITE_URL=https://matchanddesign.com` ve `PUBLIC_ALLOW_INDEXING=true` tanımlandı. Yerel geliştirme `.env` olmadan indekslemeye kapalı kalır. Sitemap henüz eklenmedi.
+**Karar (24 Kasım 2026):** Nihai domain `https://matchanddesign.com` olarak onaylandı; GitHub Pages sertifikası çalışıyor ve Enforce HTTPS açık. `.github/workflows/deploy.yml` içinde `PUBLIC_SITE_URL=https://matchanddesign.com` ve `PUBLIC_ALLOW_INDEXING=true` tanımlandı. Yerel geliştirme `.env` olmadan indekslemeye kapalı kalır. Sitemap henüz eklenmedi. X/Twitter hesabı olmadığı için kart etiketi eklenmeyecek (23 Aralık 2026).
 
 ## 7 Navigasyon
 
@@ -50,4 +50,4 @@ Market Design sayfasının iç bağlantıları **The idea / In practice / Our ap
 
 ## Yerel sürümün sınırı
 
-Bu dosyadaki kararlar için kullanıcıya soru gönderilmedi. Site yayınlanmadı. E-posta gönderilmedi. Nihai marka, kurumsal bilgi ve yayın kararları kullanıcıya aittir.
+27 Ekim 2026 yerel sürümünde site yayınlanmamıştı. Site bugün `https://matchanddesign.com` adresinde yayında (bkz. bölüm 6). 23 Aralık 2026 düzeltmeleri henüz commit edilmedi ve yayınlanmadı. Nihai marka, kurumsal bilgi ve yayın kararları kullanıcıya aittir.

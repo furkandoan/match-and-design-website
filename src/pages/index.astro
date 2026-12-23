@@ -11,17 +11,17 @@ import { en } from '../data/en';
   <section class="home-hero" aria-labelledby="hero-title">
     <div class="hero-content wrap">
       <div class="hero-copy">
-        <p class="hero-context">Mathematical design. Real-world systems.</p>
+        <p class="hero-context">{en.home.context}</p>
         <h1 id="hero-title">{en.home.headline.map(line => <span class="line">{line}</span>)}</h1>
         <p class="lead">{en.home.intro}</p>
-        <div class="hero-actions"><a class="button button--light" href="#what-we-design">{en.home.primaryCta}<Arrow /></a><a class="button button--outline" href="/approach/">Our approach<Arrow /></a></div>
+        <div class="hero-actions"><a class="button button--light" href="#what-we-design">{en.home.primaryCta}<Arrow /></a><a class="button button--outline" href="/approach/">{en.home.secondaryCta}<Arrow /></a></div>
       </div>
     </div>
     <AllocationFilm />
-    <div class="discipline-rail wrap" aria-label="Our fields"><span>Matching theory</span><span>Market design</span><span>Mechanism design</span><span>Optimization</span></div>
+    <div class="discipline-rail wrap" aria-label={en.home.fieldsLabel}>{en.home.fields.map(field => <span>{field}</span>)}</div>
   </section>
   <section class="problem-section section wrap" id="what-we-design" aria-labelledby="problem-title">
-    <p class="section-index">What we design</p>
+    <p class="section-index">{en.home.problemLabel}</p>
     <h2 id="problem-title">{en.home.problemTitle.map(line => <span class="line">{line}</span>)}</h2>
     <div class="problem-body"><p>{en.home.problemBody}</p><a class="text-link" href="/approach/">{en.home.problemLink}<Arrow /></a></div>
   </section>

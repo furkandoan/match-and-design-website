@@ -14,7 +14,7 @@ Bu konuşmaya eklenen `/Users/furkan/.codex/attachments/7b9c045e-220d-429b-8391-
 | `/Users/furkan/Desktop/Business/Match and Design/Marka ve Pazarlama/Kurumsal Kimlik/logo/matchanddesign-logo-beyaz.png` | Görselin tamamı | Koyu header'da kullanılan özgün beyaz logo |
 | `/Users/furkan/Desktop/Business/Match and Design/Marka ve Pazarlama/Kurumsal Kimlik/logo/Eduscope logos/eduscope - horizontal - dark logo.svg` | SVG | Açık zemin üzerindeki Eduscope logosu |
 | `/Users/furkan/Desktop/Business/Match and Design/Marka ve Pazarlama/Kurumsal Kimlik/logo/Eduscope logos/eduscope - horizontal - light logo.svg` | SVG | Koyu zemin üzerindeki Eduscope logosu |
-| `/Users/furkan/Desktop/Business/Match and Design/Marka ve Pazarlama/Kurumsal Kimlik/İmza Mail.docx` | Tablo 1 | Yerel sürümde kullanılan `asaf@matchanddesign.com`. Belgenin güncelliği ve ortak kurumsal adres tercihi bekliyor. Telefon, fiziksel adres ve kişinin unvanı siteye alınmadı |
+| `/Users/furkan/Desktop/Business/Match and Design/Marka ve Pazarlama/Kurumsal Kimlik/İmza Mail.docx` | Tablo 1 | Belgedeki `asaf@matchanddesign.com` artık kullanılmıyor; yerini kullanıcının bildirdiği `furkan@matchanddesign.com` aldı. Telefon, fiziksel adres ve kişinin unvanı siteye alınmadı |
 | `/Users/furkan/Desktop/Business/Match and Design/Marka ve Pazarlama/Pazarlama Metinleri ve Materyalleri/EduScope Brand Foundations.docx` | Bölüm 1, 2 ve 6 | Eduscope'a ait Poppins/koyu zemin yönergesinin kapsamını anlamak; kurumsal siteye otomatik uygulanmadı |
 | `/Users/furkan/Desktop/Business/Match and Design/Eduscope/Ürün ve Platform Tanımı/EduScope – Entegre Akademik Yönetim Platformu.docx` | Bölüm 1, 2, 3, 4 ve 9 | Ürün ailesi ve akademik planlama bağlamı. Yol haritası ile tamamlanmış ürünler ayrıldı |
 | `/Users/furkan/Desktop/Business/00_BURADAN_BASLA.md` | Dosya rehberi ve kaynak uyarıları | Kaynakların doğru konumunu bulmak; müşteri klasörü adlarından satış sonucu çıkarılmadı |
@@ -23,7 +23,9 @@ Bu konuşmaya eklenen `/Users/furkan/.codex/attachments/7b9c045e-220d-429b-8391-
 
 - FACT: Şirketin araştırma alanları ve tahsis/koordinasyon odağı kullanıcının açık çerçevesine dayanır.
 - FACT: Eduscope yükseköğretim ürün ailesidir; siteye yönlendirme kullanıcı tarafından verilen adrese yapılır.
-- FACT: Logo ve e-posta adresinin kaynakları yukarıdadır. E-postanın güncel kamuya açık kanal olması ayrıca teyit edilecek.
+- FACT: Logo ve e-posta adresinin kaynakları yukarıdadır. İletişim adresi `furkan@matchanddesign.com` kullanıcı tarafından belirlendi.
+- FACT: Eduscope tescilli markadır; sitedeki ® işareti buna dayanır. Türk Patent ve Marka Kurumu, No 2025 150860, sınıf 09 ve 42, tescil tarihi 8 Nisan 2026, sahibi Match and Design Bilişim A.Ş. Kaynak: `/Users/furkan/Desktop/Business/Match and Design/Kurumsal/Marka Tescili/Marka Tescil.pdf`. Tescil Türkiye için geçerlidir.
+- FACT: Eduscope adresi kullanıcının 23 Aralık 2026 kararıyla `https://eduscope.com.tr` oldu; `scheduler.com.tr` bu adrese yönlenir.
 - RECOMMENDATION: İngilizce, seçilen başlık, Inter ve sayfa akışı tasarım önerisidir. Mor/yeşil ve animasyon yönü kullanıcının son açık yönlendirmesine dayanır.
 - ILLUSTRATION: Approach sayfasındaki A/B/C ile X/Y/Z tahsisi varsayımsal bir seri tahsis örneğidir. Hero'nun perspektifli 14×8 / 10×6 çizge yüzeyi de temsilidir. Bunlar müşteri verisi, ürün sonucu, optimalite veya adalet iddiası değildir.
 - UNKNOWN: Şirket büyüklüğü, ölçülmüş tasarruflar, gelirler, ortaklıklar, kullanıcı/müşteri sayıları, güncel kurucu unvanı, marka yönergesinin şirket düzeyindeki nihai onayı. Bu bilgiler siteye eklenmedi.

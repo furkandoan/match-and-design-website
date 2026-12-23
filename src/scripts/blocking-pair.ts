@@ -4,6 +4,7 @@ const demo = document.querySelector<HTMLElement>('[data-blocking-demo]');
 if (demo) {
   const buttons = demo.querySelectorAll<HTMLButtonElement>('[data-blocking-phase]');
   const caption = demo.querySelector<HTMLElement>('[data-blocking-caption]');
+  const status = demo.querySelector<HTMLElement>('[data-blocking-status]');
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
   let timers: number[] = [];
   let inView = false;
@@ -30,6 +31,8 @@ if (demo) {
       manuallySelected = true;
       const id = button.dataset.blockingPhase as Phase;
       show(id);
+      // Announce only deliberate choices; the automatic introduction stays silent.
+      if (status) status.textContent = caption?.textContent ?? '';
     });
   });
   show(reduced.matches ? 'blocking' : 'current');
@@ -40,6 +43,6 @@ if (demo) {
   }, { threshold: [0, .75] });
   observer.observe(demo.querySelector('.blocking-figure') ?? demo);
   reduced.addEventListener('change', () => { stop(); if (inView) play(); else show('blocking'); });
-  document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); else if (inView && !manuallySelected) show('blocking'); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); else if (inView) play(); });
   window.addEventListener('pagehide', event => { stop(); if (!event.persisted) observer.disconnect(); });
 }

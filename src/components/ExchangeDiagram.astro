@@ -1,15 +1,17 @@
 ---
+import { science } from '../data/science';
 const pairs = [{ letter: 'A', y: 80 }, { letter: 'B', y: 190 }, { letter: 'C', y: 300 }];
+const ex = science.exchange;
 ---
-<figure class="exchange-example" data-exchange-example aria-labelledby="exchange-title">
-  <div class="exchange-top"><span id="exchange-title">See the idea</span><span>Three pairs / one pool</span></div>
-  <div class="exchange-controls" data-exchange-controls hidden aria-label="Exchange illustration">
-    <button type="button" data-exchange-mode="pairs" aria-pressed="false">Within each pair</button>
-    <button type="button" data-exchange-mode="pool" aria-pressed="true">Across the pool</button>
+<figure class="exchange-example" data-exchange-example data-pairs-status={ex.pairsStatus} data-pool-status={ex.poolStatus} aria-labelledby="exchange-title">
+  <div class="exchange-top"><span id="exchange-title">{ex.title}</span><span>{ex.subtitle}</span></div>
+  <div class="exchange-controls" data-exchange-controls hidden role="group" aria-label={ex.controlsLabel}>
+    <button type="button" data-exchange-mode="pairs" aria-pressed="false">{ex.pairsButton}</button>
+    <button type="button" data-exchange-mode="pool" aria-pressed="true">{ex.poolButton}</button>
   </div>
   <svg viewBox="0 0 560 370" role="img" aria-labelledby="exchange-svg-title exchange-svg-desc">
-    <title id="exchange-svg-title">An illustrative three-pair donor exchange</title>
-    <desc id="exchange-svg-desc">Donors A, B and C cannot donate to their own recipients. In this hypothetical pool, donor A can donate to recipient B, donor B to recipient C, and donor C to recipient A.</desc>
+    <title id="exchange-svg-title">{ex.svgTitle}</title>
+    <desc id="exchange-svg-desc">{ex.svgDesc}</desc>
     <defs><marker id="exchange-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="m1 1 5 3-5 3" fill="none" stroke="#00f59b" stroke-width="1.5" /></marker></defs>
     <g class="exchange-pair-lines" fill="none" stroke="#9389b2" stroke-width="1.2" stroke-dasharray="4 7">
       {pairs.map(pair => <path d={`M160 ${pair.y}H400`} />)}
@@ -25,13 +27,13 @@ const pairs = [{ letter: 'A', y: 80 }, { letter: 'B', y: 190 }, { letter: 'C', y
     {pairs.map(pair => <g class="exchange-pair">
       <rect x="20" y={pair.y-24} width="140" height="48" rx="24" fill="#292459" stroke="#8b80ae" />
       <circle cx="32" cy={pair.y} r="4" fill="#00f59b" />
-      <text x="100" y={pair.y+9} text-anchor="middle">Donor {pair.letter}</text>
+      <text x="100" y={pair.y+9} text-anchor="middle">{ex.donorPrefix} {pair.letter}</text>
       <rect x="400" y={pair.y-24} width="140" height="48" rx="24" fill="#292459" stroke="#8b80ae" />
-      <text x="470" y={pair.y+9} text-anchor="middle">Patient {pair.letter}</text>
+      <text x="470" y={pair.y+9} text-anchor="middle">{ex.patientPrefix} {pair.letter}</text>
     </g>)}
   </svg>
-  <p class="exchange-status" data-exchange-status aria-live="polite" aria-atomic="true">A → B. B → C. C → A. Each recipient has a compatible donor in the pool.</p>
-  <figcaption>Schematic example, not patient data or a clinical compatibility assessment.</figcaption>
+  <p class="exchange-status" data-exchange-status aria-live="polite" aria-atomic="true">{ex.poolStatus}</p>
+  <figcaption>{ex.caption}</figcaption>
 </figure>
 
 <script>
@@ -47,8 +49,8 @@ const pairs = [{ letter: 'A', y: 80 }, { letter: 'B', y: 190 }, { letter: 'C', y
         example.dataset.mode = mode;
         buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
         status.textContent = mode === 'pairs'
-          ? 'Within these hypothetical pairs, none of the three donors is compatible with their intended recipient.'
-          : 'A → B. B → C. C → A. Each recipient has a compatible donor in the pool.';
+          ? (example.dataset.pairsStatus ?? '')
+          : (example.dataset.poolStatus ?? '');
       }));
     }
   }

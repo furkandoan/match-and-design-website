@@ -3,7 +3,7 @@ export const site = {
   name: 'Match & Design',
   legalName: 'Match & Design Bilişim A.Ş.',
   language: 'en',
-  eduscopeUrl: 'https://scheduler.com.tr',
+  eduscopeUrl: 'https://eduscope.com.tr',
   // Public contact address specified by the user on 27 October 2026.
   contactEmail: 'furkan@matchanddesign.com',
   contactSubject: 'An allocation problem — Match & Design',
@@ -17,4 +17,13 @@ export const navigation = [
   { label: 'Applications', href: '/work/' },
   { label: 'Market Design', href: '/market-design/' },
   { label: 'About', href: '/about/' },
+] as const;
+
+export const publicRoutes = [
+  '/',
+  '/approach/',
+  '/work/',
+  '/market-design/',
+  '/about/',
+  '/contact/',
 ] as const;

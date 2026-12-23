@@ -5,11 +5,11 @@ import Arrow from './Arrow.astro';
 ---
 <footer class="site-footer wrap">
   <div class="footer-upper">
-    <div><a class="footer-brand" href="/">{site.name}</a><p>{en.footer.statement}</p><p class="footer-fields">Matching theory. Market design.<br />Mechanism design. Optimization.</p></div>
-    <nav aria-label="Footer navigation">
+    <div><a class="footer-brand" href="/">{site.name}</a><p>{en.footer.statement}</p><p class="footer-fields">{en.footer.fields.map(line => <span class="line">{line}</span>)}</p></div>
+    <nav aria-label={en.ui.footerNavLabel}>
       {navigation.map(item => <a href={item.href}>{item.label}</a>)}
-      <a href={EDUSCOPE_URL}>Eduscope <Arrow direction="up-right" /></a>
-      <a href="/contact/">Contact</a>
+      <a href={EDUSCOPE_URL}>{en.ui.eduscopeLink} <Arrow direction="up-right" /></a>
+      <a href="/contact/">{en.ui.contactLink}</a>
     </nav>
   </div>
   <div class="footer-lower"><p>© {new Date().getFullYear()} {site.legalName}</p><a href="#top">{en.footer.top}<Arrow direction="down" class="turn-up" /></a></div>

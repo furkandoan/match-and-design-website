@@ -30,7 +30,7 @@ if (scene && canvas && hero) {
     const draw = () => {
       context.clearRect(0, 0, width, height);
       const points = field.nodes.map(node => projectNode(node, elapsed, width, height));
-      const reveal = Math.max(0, Math.min(1, (elapsed - 900) / 1800));
+      const reveal = Math.max(.26, Math.min(1, .26 + .74 * Math.max(0, elapsed - 200) / 1500));
 
       // A fine plane of feasible connections is visible behind the selected matching.
       context.lineWidth = .8;

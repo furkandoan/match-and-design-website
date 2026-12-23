@@ -1,6 +1,6 @@
 # Match & Design kurumsal web sitesi
 
-Bu proje Match & Design Bilişim A.Ş.'nin kurumsal web sitesidir. Eduscope ürün sitesi ayrı tutulur ve `https://scheduler.com.tr` adresine yönlendirilir.
+Bu proje Match & Design Bilişim A.Ş.'nin kurumsal web sitesidir. Eduscope ürün sitesi ayrı tutulur ve `https://eduscope.com.tr` adresine yönlendirilir.
 
 Proje konumu: `/Users/furkan/Desktop/Business/match-and-design-website`
 
@@ -31,7 +31,7 @@ npm run preview
 ## Sayfalar
 
 - `/` — Home
-- `/approach/` — Approach ve etkileşimli tahsis örneği
+- `/approach/` — Approach ve etkileşimli blocking pair örneği
 - `/work/` — Applications; gerçek ürün ailesi ve potansiyel problem sınıfları ayrı anlatılır
 - `/market-design/` — The Science of Allocation; matching/market design, Nobel, kaynaklı uygulamalar ve temsili takas örneği
 - `/about/` — Company
@@ -77,8 +77,8 @@ Marka renkleri `--purple: #292459` ve `--green: #00f59b`; yazı tipi yerelden y�
 
 İlk sürüm İngilizcedir. Türkçe için `src/data/tr.ts` eklenebilir ve `/tr/` sayfaları aynı bileşenleri kullanabilir. `Base.astro` içindeki dil ve sosyal metadata da sayfa dilini alacak şekilde genişletilmelidir. Çeviri hazır olmadan işlevsiz dil seçici gösterilmez. Bu sürüm iki dilli olarak sunulmamaktadır.
 
-## Yayın öncesi
+## Yayın durumu
 
-Şimdilik `.env` gerekmez. `.env.example` dosyasındaki alanlar, nihai domain ve yayın kararı kesinleştiğinde kullanılır. Domain tanımlı olmadığında canonical/og:url üretilmez; bütün sayfalarda noindex bulunur ve robots.txt taramayı kapatır. Nihai domain, sitemap ve indeksleme son yayın aşamasında birlikte tamamlanmalıdır. Herhangi bir domain, hosting veya analitik hesabında işlem yapılmamıştır.
+Site `https://matchanddesign.com` adresinde yayındadır. `main` dalına yapılan her push, `.github/workflows/deploy.yml` ile siteyi yeniden yayınlar; domain ve indeksleme ayarları bu dosyadadır. Yerel geliştirmede `.env` gerekmez. Domain tanımlı olmadığında canonical/og:url üretilmez; bütün sayfalarda noindex bulunur ve robots.txt taramayı kapatır. Sitemap henüz eklenmedi; analitik kurulmadı.
 
 Kaynak Word/PDF/sunum dosyaları ve Business içindeki diğer klasörler değiştirilmemiştir.
